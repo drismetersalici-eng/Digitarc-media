@@ -1,0 +1,38 @@
+{
+  "slug": "2026-11-23-reel-ai-photo-ceph",
+  "handle": "@digitarc.ortho",
+  "reel": {
+    "hook": {
+      "tr": "Profil fotoğrafı sefalometrik röntgenin yerini tutabilir mi?",
+      "en": "Can a profile photo replace the lateral ceph?"
+    },
+    "beats": [
+      {
+        "kicker": "THE STUDY",
+        "stat": "1500",
+        "tr": "hastanın profil fotoğrafı ve sefalometrisi eşleştirildi",
+        "en": "patients: profile photos paired with their ceph tracings"
+      },
+      {
+        "kicker": "THE RESULT",
+        "stat": "2.32 mm",
+        "tr": "ortalama nokta hatası; yumuşak dokuda yaklaşık 1,1 mm",
+        "en": "mean landmark error; about 1.1 mm on soft-tissue points"
+      },
+      {
+        "kicker": "THE CATCH",
+        "stat": "6.03°",
+        "tr": "U1/PP açısında hata; Sella ve Gonion'da 4 mm üstü",
+        "en": "error on U1/PP; Sella and Gonion over 4 mm"
+      },
+      {
+        "kicker": "THE VERDICT",
+        "tr": "Tarama için umut verici, röntgenin yerini tutmuyor",
+        "en": "Promising for screening, but not a replacement for the ceph."
+      }
+    ],
+    "source": "Osman OM, El-Beialy AR, Hamed M, El Zawahry NO. BMC Oral Health. 2026;26. doi:10.1186/s12903-026-10132-9",
+    "endTr": "Kaynak ve DOI açıklamada",
+    "endEn": "Source and DOI in the caption"
+  }
+}
