@@ -1,0 +1,38 @@
+{
+  "slug": "2026-11-28-reel-chlorhexidine-braces",
+  "handle": "@digitarc.ortho",
+  "reel": {
+    "hook": {
+      "tr": "Her braketli hastaya klorheksidin şart mı?",
+      "en": "Does every braces patient need chlorhexidine?"
+    },
+    "beats": [
+      {
+        "kicker": "THE STUDY",
+        "stat": "21",
+        "tr": "randomize çalışma; toplam 904 hasta",
+        "en": "randomised trials in fixed-appliance patients, pooled in one meta-analysis"
+      },
+      {
+        "kicker": "THE RESULT",
+        "stat": "−0.68",
+        "tr": "%0,2 klorheksidinle plak indeksinde ortalama fark",
+        "en": "mean plaque index difference with 0.2% chlorhexidine"
+      },
+      {
+        "kicker": "THE CATCH",
+        "stat": "%93",
+        "tr": "plakta heterojenlik (I²); takip çoğunlukla kısa",
+        "en": "heterogeneity (I²) for plaque; follow-up mostly two months or less"
+      },
+      {
+        "kicker": "THE VERDICT",
+        "tr": "Rutin reçete değil: seçici ve kısa süreli kullanım",
+        "en": "A short-term adjunct for selected patients, not a routine prescription"
+      }
+    ],
+    "source": "Dashti AI et al. Prog Orthod. 2026;27. doi:10.1186/s40510-026-00649-8",
+    "endTr": "Kaynak ve DOI açıklamada",
+    "endEn": "Source and DOI in the caption"
+  }
+}
