@@ -1,0 +1,38 @@
+{
+  "slug": "2026-11-21-reel-space-loss-e",
+  "handle": "@digitarc.ortho",
+  "reel": {
+    "hook": {
+      "tr": "Alt E erken çekilirse ne kadar yer kaybedilir?",
+      "en": "How much space is lost when a lower E goes early?"
+    },
+    "beats": [
+      {
+        "kicker": "THE STUDY",
+        "stat": "38",
+        "tr": "çocuk; 3 çalışmanın verisi birleştirildi",
+        "en": "children from 3 studies, first permanent molars erupted"
+      },
+      {
+        "kicker": "THE RESULT",
+        "stat": "1.24 mm",
+        "tr": "9–10. ayda ortalama kayıp; 3. ayda 0,80 mm",
+        "en": "mean space loss by 9–10 months; already 0.80 mm at 3 months"
+      },
+      {
+        "kicker": "THE CATCH",
+        "stat": "10 ay",
+        "tr": "en uzun takip; örneklem küçük, yalnızca alt çene",
+        "en": "longest follow-up; small sample, mandibular data only"
+      },
+      {
+        "kicker": "THE VERDICT",
+        "tr": "Rutin yer tutucu için kanıt yok, karar vakaya göre",
+        "en": "No evidence for routine space maintainers; decide case by case"
+      }
+    ],
+    "source": "El-Motayam AK et al. BMC Oral Health. 2026;26. doi:10.1186/s12903-026-10044-8",
+    "endTr": "Kaynak ve DOI açıklamada",
+    "endEn": "Source and DOI in the caption"
+  }
+}
