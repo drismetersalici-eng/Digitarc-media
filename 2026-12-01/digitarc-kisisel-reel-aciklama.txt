@@ -4,7 +4,7 @@ Dijital ortodonti için hazırladığımız siteyi tanıtmak istedim: digit-arc.
 ▪️ Arcus: ortodonti sorularını yanıtlayan yapay zekâ asistanımız
 ▪️ Hasta rehberi: yeni braketlenenler için kurallar, diş bakımı, beslenme, lastikler ve pekiştiriciler
 ▪️ 7 dil: Türkçe, English, Ελληνικά, Русский, فارسی, العربية, עברית
-▪️ Hakkında: çalışmalarım ve yayınlarım
+▪️ Hakkında: kimim ve hangi alanlarda çalışıyorum
 
 Dijital ortodonti, önce kanıt. Güncel araştırma özetleri için @digitarc.ortho
 
