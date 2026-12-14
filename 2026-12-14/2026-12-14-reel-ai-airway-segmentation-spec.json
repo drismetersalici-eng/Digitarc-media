@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-14-reel-ai-airway-segmentation",
+  "handle": "@digitarc.ortho",
+  "reel": {
+    "hook": {
+      "tr": "Yapay zeka hava yolunu CBCT'de doğru çizebilir mi?",
+      "en": "Can AI accurately outline the airway on CBCT?"
+    },
+    "beats": [
+      {
+        "kicker": "THE STUDY",
+        "stat": "24",
+        "tr": "çalışma yeni bir sistematik derlemede incelendi",
+        "en": "studies on AI for upper-airway imaging, systematically reviewed"
+      },
+      {
+        "kicker": "THE RESULT",
+        "stat": "0.935",
+        "tr": "3B hava yolu segmentasyonunda ortak Dice skoru",
+        "en": "pooled Dice score for 3D airway segmentation (1 = perfect overlap)"
+      },
+      {
+        "kicker": "THE CATCH",
+        "stat": "7/24",
+        "tr": "çalışma havuzlanabildi; dış doğrulama hâlâ az",
+        "en": "studies could be pooled; external validation is still rare"
+      },
+      {
+        "kicker": "THE VERDICT",
+        "tr": "Umut verici; yaygın kullanım öncesi dış doğrulama şart",
+        "en": "Promising, but external validation is needed before routine clinical use."
+      }
+    ],
+    "source": "Guimarães HHDSD, Matos KN. Int Orthod. 2026;24(4S):101249. doi:10.1016/j.ortho.2026.101249",
+    "endTr": "Kaynak ve DOI açıklamada",
+    "endEn": "Source and DOI in the caption"
+  }
+}

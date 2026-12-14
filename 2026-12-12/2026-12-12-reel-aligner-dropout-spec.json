@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-12-reel-aligner-dropout",
+  "handle": "@digitarc.ortho",
+  "reel": {
+    "hook": {
+      "tr": "Şeffaf plak hastaları tedaviyi daha mı çok bırakır?",
+      "en": "Do aligner patients quit treatment more often?"
+    },
+    "beats": [
+      {
+        "kicker": "THE STUDY",
+        "stat": "12",
+        "tr": "randomize çalışma, toplam 567 hasta",
+        "en": "randomized trials with 567 patients in total"
+      },
+      {
+        "kicker": "THE RESULT",
+        "stat": "1.33",
+        "tr": "olasılık oranı: anlamlı bir fark bulunmadı",
+        "en": "dropout odds ratio (CI 0.65–2.71), no significant difference"
+      },
+      {
+        "kicker": "THE CATCH",
+        "stat": "7/12",
+        "tr": "çalışmada hiç bırakan olmadı; veri çok seyrek",
+        "en": "trials had zero dropouts; none made dropout the main outcome"
+      },
+      {
+        "kicker": "THE VERDICT",
+        "tr": "Düşük kesinlik: soru hâlâ açık",
+        "en": "Low-certainty evidence: no clear difference, but the question stays open."
+      }
+    ],
+    "source": "Meira M, Sicilia L, Oliveira N, et al. Prog Orthod. 2026;27. doi:10.1186/s40510-026-00657-8",
+    "endTr": "Kaynak ve DOI açıklamada",
+    "endEn": "Source and DOI in the caption"
+  }
+}
